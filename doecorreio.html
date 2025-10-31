@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doe Correios - Semeando Esperança</title>
+    <link rel="icon" type="image/x-icon" href="Fotos/Logo_pgn.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+   <header>
+        <nav>
+            <ul>
+                <div class="logo-container">
+                    <a href="index.html"><img src="Fotos/Doe/logo_c_nome.png" alt="Logo Semeando Esperança" ></a>
+                  </div>
+                <li><a href="sobrenos.html">Sobre nós</a></li>
+                <li><a href="transparencia.html">Transparência</a></li>
+                <li><a href="SejaParceiro.html">Seja Parceiro</a></li>
+                <li><a href="contato.html">Contato</a></li>
+                <li><a href="Parceiros.html">Parceiros</a></li>
+                 <li><a  href="index.html" class="btn-doar" class="link-cinza">Doar</a></li>
+            </ul>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="correio">
+        <div class="container-correio">
+            <h1>Escolha o correio mais próximo de você!</h1>
+
+            <iframe 
+              class="map-frame"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3656.674421548598!2d-47.99856988502237!3d-22.2900289853281!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94c7cdebd1485a15%3A0x257ba8f49af1c7f!2sBrotas%2C%20SP%2C%2017350-000!5e0!3m2!1spt-BR!2sbr!4v1698179080654!5m2!1spt-BR!2sbr" 
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+
+            <form>
+                <label for="nome">Nome completo:</label>
+                <input type="text" id="nome" name="nome" placeholder="Seu nome completo" required>
+      
+                <label for="cpf-correio">CPF:</label>
+                <input type="text" id="cpf" name="cpf" placeholder="Seu CPF" required>
+
+                <label for="cidade">Cidade:</label>
+                <input type="text" id="cidade" name="cidade" placeholder="Sua cidade" required>
+      
+                <a href="doeAlimentossucesso.html"><button type="submit">Doe</button></a>
+            </form>
+        </div>
+    </div>
+    
+ <footer>
+        <div id="footer_content">
+            <div id="footer_contacts">
+                <img src="Fotos/Doe/logo_pgn.png">
+                <p>Siga-nos</p>
+                <div id="footer_social_midia">
+                    <a href="#" class="footer-link" id="instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="#" class="footer-link" id="facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+                    <a href="#" class="footer-link" id="whatsapp">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+                    <a href="#" class="footer-link" id="x">
+                        <i class="fa-brands fa-x-twitter"></i>
+                    </a>
+                </div>
+            </div>
+
+            <ul class="footer-list">
+                <li>
+                    <h3>Empresa</h3>
+                </li>
+                <li>
+                    <a href="#" class="footer-link">Sobre nós</a>
+                </li>
+                <li>
+                    <a href="#" class="footer-link">Integrantes</a>
+                </li>
+            </ul>
+
+            <ul class="footer-list">
+                <li>
+                    <h3>Ajuda</h3>
+                </li>
+                <li>
+                    <a href="#" class="footer-link">Comunidade no facebook</a>
+                </li>
+                <div id="footer_mandarEmail">
+                    <h3>Quer receber notificações? Cadastre-se:</h3>
+                    <p>Cadastre seu email para sempre receber notícias sobre novos países que precisam da sua ajuda</p>
+                    <div id="input-group">
+                        <input type="email" id="email">
+                        <button>
+                            <i class="fa-regular fa-envelope"></i>
+                        </button>
+                    </div>
+                </div>
+            </ul>
+        </div>
+    </footer>
+
+</body>
+</html>

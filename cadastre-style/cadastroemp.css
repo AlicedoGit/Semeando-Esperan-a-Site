@@ -1,0 +1,380 @@
+header {
+    background-color: white;
+    color: black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 40px; 
+    height: 90px;
+    position: fixed;       /* fixa o header no topo */
+    top: 0;                /* gruda no topo */
+    left: 0;               /* alinha à esquerda */
+    width: 100%;           /* ocupa toda a largura */
+    z-index: 1000;         /* fica acima dos outros elementos */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* sombra leve opcional */
+}
+header img{
+    display: flex;
+    width: 35px;
+    height: 40px;
+    right: -35px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 140px; /* Espaço entre os itens */
+    margin: 0;
+    padding: 0;
+}
+nav ul li {
+    display: flex;
+    align-items: center;
+  }  
+
+
+nav a {
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+}
+nav a :hover{
+    cursor: pointer;
+    background-color: darkgrey;
+}
+.logo-container {
+    position: relative;
+    height: 70px; /* mesma altura do header */
+  }
+  
+  .logo-container img {
+    height: 78px; /* Maior que o header */
+    width: 140px;
+    left:5px;
+    top: -60px;
+    transform: translateY(-10%); /* Centraliza verticalmente mesmo fora do header */
+  }
+
+.btn-doar {
+    color: white;
+    padding: 5px 10px;
+    border-radius: 30px;
+    background-color: #2FA441;
+    background: linear-gradient(to right, #2FA441, #83C440); 
+    text-decoration: none;
+}
+
+/* ===== BODY ===== */
+body {
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  background-color: #f2fbe4;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+}
+
+main {
+  width: 100%;
+  max-width: 1200px;
+  margin-top: 140px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* ===== LOGO CENTRAL ===== */
+.logo {
+  width: 350px;
+  margin-bottom: 40px;
+}
+
+/* ===== BOTÃO PRINCIPAL ===== */
+.btn-principal {
+  background-color: #64b32c;
+  color: white;
+  font-weight: bold;
+  font-size: 24px;
+  padding: 20px 50px;
+  border: none;
+  border-radius: 40px;
+  box-shadow: 0 5px 8px rgba(0,0,0,0.2);
+  margin: 30px auto 50px;
+  transition: 0.3s;
+  display: block;
+}
+
+/* ===== FORMULÁRIOS ===== */
+.form-container {
+  display: flex;
+  justify-content: center;
+  gap: 70px;
+  flex-wrap: wrap;
+}
+
+.form-box {
+  background-color: white;
+  padding: 40px;
+  border-radius: 20px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+  width: 360px;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-box label {
+  font-size: 1rem;
+  margin-top: 12px;
+  color: #333;
+}
+
+.form-box input {
+  margin-top: 8px;
+  padding: 12px 15px;
+  border: none;
+  border-radius: 25px;
+  background-color: #eeeeee;
+  font-size: 1rem;
+}
+
+/* garante que labels fiquem em bloco e inputs ocupem 100% */
+.form-endereco label,
+.form-endereco input {
+  display: block;
+}
+
+/* container do endereço em 2 colunas */
+.form-endereco {
+  background-color: white;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+  width: 90%;
+  max-width: 1000px;
+  margin-bottom: 20px;
+  margin-top: 40px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 40px;
+  row-gap: 18px;
+  box-sizing: border-box;
+}
+
+/* cada par label+input fica numa coluna e empilha verticalmente */
+.form-endereco .field {
+  display: flex;
+  flex-direction: column;
+}
+
+/* espaçamento do label */
+.form-endereco label {
+  font-size: 0.95rem;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+/* inputs do endereço: largura total da coluna e visual igual aos outros */
+.form-endereco input {
+  padding: 12px 15px;
+  border: none;
+  border-radius: 25px;
+  background-color: #eeeeee;
+  font-size: 1rem;
+  width: 100%;
+  box-sizing: border-box;
+  outline: none; /* evita contorno escuro do screenshot */
+}
+
+/* opcional: torna o layout responsivo para telas pequenas */
+@media (max-width: 780px) {
+  .form-endereco {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+/* ===== BOTÃO CADASTRAR ===== */
+.btn-cadastrar {
+  margin-top: 60px;
+  background-color: #64b32c;
+  color: white;
+  font-weight: bold;
+  font-size: 22px;
+  padding: 15px 45px;
+  margin-bottom: 60px;
+  border: none;
+  border-radius: 30px;
+  box-shadow: 0 5px 8px rgba(0,0,0,0.2);
+  cursor: pointer;
+  transition: 0.3s;
+  display: block;
+}
+
+.btn-cadastrar:hover {
+  background-color: #5aa528;
+}
+
+/* RODAPÉ */
+footer {
+  width: 100vw; /* ocupa 100% da largura da janela */
+  background-color: #2e7031;
+  color: white;
+  padding: 40px 20px 20px;
+  font-family: Arial, sans-serif;
+  margin: 0; /* remove qualquer margem externa */
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+
+footer h1{
+  margin-top: auto;
+}
+footer img{
+    display: flex;
+    width: 80px;
+    height: 55px;
+    right: -35px;
+}
+
+/* CONTEÚDO PRINCIPAL DO FOOTER */
+#footer_content {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 40px;
+  max-width: 1200px;
+  margin: 0 auto; /* centraliza o conteúdo dentro do footer */
+}
+
+/* COLUNA DE CONTATOS / LOGO */
+#footer_contacts h1 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+#footer_contacts p {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+/* ÍCONES DE REDE SOCIAL */
+#footer_social_midia {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+#footer_social_midia a {
+  color: white;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+#footer_social_midia a:hover {
+  color: #b8ffb8;
+  transform: scale(1.05);
+}
+
+/* LISTAS DE LINKS */
+.footer-list {
+  list-style: none;
+  padding: 0;
+  min-width: 200px;
+}
+
+.footer-list h3 {
+  margin-bottom: 15px;
+  font-size: 18px;
+  color: #fff;
+}
+
+.footer-list a {
+  color: #d9f0da;
+  text-decoration: none;
+  font-size: 15px;
+}
+
+.footer-list a:hover {
+  text-decoration: underline;
+  color: #ffffff;
+}
+
+/* SEÇÃO DE EMAIL */
+#footer_mandarEmail {
+  margin-top: 20px;
+}
+
+#footer_mandarEmail h3 {
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+
+#footer_mandarEmail p {
+  font-size: 13px;
+  color: #c9eac9;
+  margin-bottom: 10px;
+}
+
+#input-group {
+  display: flex;
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden;
+  width: 100%;
+  max-width: 280px;
+}
+
+#input-group input {
+  border: none;
+  outline: none;
+  padding: 10px;
+  flex: 1;
+  font-size: 14px;
+}
+
+#input-group button {
+  background-color: #2fa441;
+  border: none;
+  color: white;
+  padding: 0 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#input-group button:hover {
+  background-color: #3dc451;
+}
+
+/* RODAPÉ INFERIOR */
+footer::after {
+  content: "© 2025 Semeando Esperança - CNPJ: 00.000.000/0000-05";
+  display: block;
+  text-align: center;
+  margin-top: 30px;
+  font-size: 14px;
+  color: #d0ead1;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 850px) {
+  #footer_content {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  #footer_social_midia {
+    flex-direction: row;
+    justify-content: center;
+  }
+
+  #input-group {
+    margin: 0 auto;
+  }
+}

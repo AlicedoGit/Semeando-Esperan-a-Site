@@ -1,0 +1,282 @@
+header {
+    background-color: white;
+    color: black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 40px; 
+    height: 90px;
+    position: fixed;       /* fixa o header no topo */
+    top: 0;                /* gruda no topo */
+    left: 0;               /* alinha à esquerda */
+    width: 100%;           /* ocupa toda a largura */
+    z-index: 1000;         /* fica acima dos outros elementos */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); /* sombra leve opcional */
+}
+header img{
+    display: flex;
+    width: 35px;
+    height: 40px;
+    right: -35px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 140px; /* Espaço entre os itens */
+    margin: 0;
+    padding: 0;
+}
+nav ul li {
+    display: flex;
+    align-items: center;
+  }  
+
+
+nav a {
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+}
+nav a :hover{
+    cursor: pointer;
+    background-color: darkgrey;
+}
+.logo-container {
+    position: relative;
+    height: 70px; /* mesma altura do header */
+  }
+  
+  .logo-container img {
+    height: 78px; /* Maior que o header */
+    width: 140px;
+    left:5px;
+    top: -60px;
+    transform: translateY(-10%); /* Centraliza verticalmente mesmo fora do header */
+  }
+
+.btn-doar {
+    color: white;
+    padding: 5px 10px;
+    border-radius: 30px;
+    background-color: #2FA441;
+    background: linear-gradient(to right, #2FA441, #83C440); 
+    text-decoration: none;
+}
+
+/* ==== CORPO ==== */
+body {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: #EBFFCD;
+    margin: 0;
+    padding-top: 90px; /* Espaço para o header fixo */
+    overflow-x: hidden;
+}
+
+/* ==== IMAGEM DE FUNDO ==== */
+.fundo-container {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.fundo-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* ==== BOTÕES SOBRE A IMAGEM ==== */
+.botoes-container {
+    position: absolute;
+    top: 50%; /* Centraliza verticalmente */
+    left: 10%; /* Move um pouco para a esquerda */
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 120px;
+}
+
+.botoes-container button {
+    background: linear-gradient(to right, #2FA441, #83C440);
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 20px;
+    padding: 20px 40px;
+    font-size: 30px;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.25);
+    transition: all 0.3s ease-in-out;
+    height: 90px;
+}
+
+.botoes-container button:hover {
+    background: linear-gradient(to right, #27903a, #75b73a);
+    transform: scale(1.05);
+}
+
+/* RODAPÉ */
+footer {
+  width: 100vw; /* ocupa 100% da largura da janela */
+  background-color: #2e7031;
+  color: white;
+  padding: 40px 20px 20px;
+  font-family: Arial, sans-serif;
+  margin: 0; /* remove qualquer margem externa */
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+
+footer h1{
+  margin-top: auto;
+}
+footer img{
+    display: flex;
+    width: 80px;
+    height: 55px;
+    right: -35px;
+}
+
+/* CONTEÚDO PRINCIPAL DO FOOTER */
+#footer_content {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 40px;
+  max-width: 1200px;
+  margin: 0 auto; /* centraliza o conteúdo dentro do footer */
+}
+
+/* COLUNA DE CONTATOS / LOGO */
+#footer_contacts h1 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+#footer_contacts p {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+/* ÍCONES DE REDE SOCIAL */
+#footer_social_midia {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+#footer_social_midia a {
+  color: white;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+#footer_social_midia a:hover {
+  color: #b8ffb8;
+  transform: scale(1.05);
+}
+
+/* LISTAS DE LINKS */
+.footer-list {
+  list-style: none;
+  padding: 0;
+  min-width: 200px;
+}
+
+.footer-list h3 {
+  margin-bottom: 15px;
+  font-size: 18px;
+  color: #fff;
+}
+
+.footer-list a {
+  color: #d9f0da;
+  text-decoration: none;
+  font-size: 15px;
+}
+
+.footer-list a:hover {
+  text-decoration: underline;
+  color: #ffffff;
+}
+
+/* SEÇÃO DE EMAIL */
+#footer_mandarEmail {
+  margin-top: 20px;
+}
+
+#footer_mandarEmail h3 {
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+
+#footer_mandarEmail p {
+  font-size: 13px;
+  color: #c9eac9;
+  margin-bottom: 10px;
+}
+
+#input-group {
+  display: flex;
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden;
+  width: 100%;
+  max-width: 280px;
+}
+
+#input-group input {
+  border: none;
+  outline: none;
+  padding: 10px;
+  flex: 1;
+  font-size: 14px;
+}
+
+#input-group button {
+  background-color: #2fa441;
+  border: none;
+  color: white;
+  padding: 0 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#input-group button:hover {
+  background-color: #3dc451;
+}
+
+/* RODAPÉ INFERIOR */
+footer::after {
+  content: "© 2025 Semeando Esperança - CNPJ: 00.000.000/0000-05";
+  display: block;
+  text-align: center;
+  margin-top: 30px;
+  font-size: 14px;
+  color: #d0ead1;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 850px) {
+  #footer_content {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  #footer_social_midia {
+    flex-direction: row;
+    justify-content: center;
+  }
+
+  #input-group {
+    margin: 0 auto;
+  }
+}

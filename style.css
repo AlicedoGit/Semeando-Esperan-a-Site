@@ -1,0 +1,624 @@
+
+header {
+    background-color: white;
+    color: black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 40px; 
+    height: 90px;
+    position: fixed;       
+    top: 0;                
+    left: 0;               
+    width: 100%;           
+    z-index: 1000;         
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+header img{
+    display: flex;
+    width: 35px;
+    height: 40px;
+    right: -35px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 140px; 
+    margin: 0;
+    padding: 0;
+}
+nav ul li {
+    display: flex;
+    align-items: center;
+  }  
+
+
+nav a {
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+}
+nav a :hover{
+    cursor: pointer;
+    background-color: darkgrey;
+}
+.logo-container {
+    position: relative;
+    height: 70px; 
+  }
+  
+  .logo-container img {
+    height: 78px; 
+    width: 140px;
+    left:5px;
+    top: -60px;
+    transform: translateY(-10%); 
+  }
+
+.btn-doar {
+    color: white;
+    padding: 5px 10px;
+    border-radius: 30px;
+    background-color: #2FA441;
+    background: linear-gradient(to right, #2FA441, #83C440); 
+    text-decoration: none;
+}
+
+h1{
+    text-align: center;
+    margin-top: 150px;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #ffffff;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* CONTAINER PRINCIPAL */
+.container {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  padding: 40px;
+  max-width: 1000px;
+  width: 100%;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+/* LADOS */
+.left,
+.right {
+  background-color: #f1ffe6;
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+/* LADO ESQUERDO */
+.left {
+  flex: 1;
+  text-align: center;
+}
+
+.plant-image-coreia {
+  width: 100%;
+  max-width: 200px;
+  height: auto;
+  display: block;
+  margin: 0 auto 15px;
+  border-radius: 10px;
+}
+
+.plant-image-paquistao {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  display: block;
+  margin: 0 auto 15px;
+  border-radius: 10px;
+}
+
+.plant-image-liberia {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  display: block;
+  margin: 0 auto 15px;
+  border-radius: 10px;
+}
+
+.plant-image-haiti {
+  width: 100%;
+  max-width: 150px;
+  height: auto;
+  display: block;
+  margin: 0 auto 15px;
+  border-radius: 10px;
+}
+
+.plant-image-afeganistao {
+  width: 100%;
+  max-width: 150px;
+  height: auto;
+  display: block;
+  margin: 0 auto 15px;
+  border-radius: 10px;
+}
+
+.plant-image-norte {
+  width: 100%;
+  max-width: 200px;
+  height: auto;
+  display: block;
+  margin: 0 auto 15px;
+  border-radius: 10px;
+}
+
+.plant-image-nordeste {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  display: block;
+  margin: 0 auto 15px;
+  border-radius: 10px;
+}
+
+.plant-image-sudeste {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  display: block;
+  margin: 0 auto 15px;
+  border-radius: 10px;
+}
+
+.plant-image-sul {
+  width: 100%;
+  max-width: 150px;
+  height: auto;
+  display: block;
+  margin: 0 auto 15px;
+  border-radius: 10px;
+}
+
+.plant-image-centro {
+  width: 100%;
+  max-width: 150px;
+  height: auto;
+  display: block;
+  margin: 0 auto 15px;
+  border-radius: 10px;
+}
+
+.plant-image-alimentos {
+  width: 100%;
+  max-width: 200px;
+  height: auto;
+  display: block;
+  margin: 0 auto 15px;
+  border-radius: 10px;
+}
+
+.progress-container {
+  background-color: #ecffe0;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: left;
+}
+
+.progress-bar {
+  width: 100%;
+  background-color: #d9fdd3;
+  border-radius: 20px;
+  height: 15px;
+  margin-top: 10px;
+  overflow: hidden;
+}
+
+.progress-50 {
+  background-color: #2e7d32;
+  height: 100%;
+  width: 50%;
+  transition: width 0.6s ease;
+  border-radius: 20px;
+}
+
+.progress-40 {
+  background-color: #2e7d32;
+  height: 100%;
+  width: 40%;
+  transition: width 0.6s ease;
+  border-radius: 20px;
+}
+
+.progress-20 {
+  background-color: #2e7d32;
+  height: 100%;
+  width: 20%;
+  transition: width 0.6s ease;
+  border-radius: 20px;
+}
+
+.progress-10 {
+  background-color: #2e7d32;
+  height: 100%;
+  width: 10%;
+  transition: width 0.6s ease;
+  border-radius: 20px;
+}
+
+.stats {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  margin-top: 10px;
+  flex-wrap: wrap;
+}
+
+/* LADO DIREITO */
+.right {
+  flex: 1;
+  max-width: 350px;
+}
+
+.right h2 {
+  margin: 0;
+  color: #1a1a1a;
+  text-align: center;
+}
+
+.amount {
+  color: #1b8a36;
+  font-size: 28px;
+  margin: 15px 0 25px;
+  text-align: center;
+}
+
+/* BOTÕES DE DOAÇÃO */
+.donation-options {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.donation-options button,
+.custom-amount {
+  padding: 10px;
+  font-size: 16px;
+  border: 2px solid #c5f7c5;
+  border-radius: 10px;
+  background-color: #eaffea;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.donation-options button:hover {
+  background-color: #c2f2c2;
+}
+
+.donation-options .selected {
+  background-color: #c5f7c5;
+  font-weight: bold;
+  border-color: #89e589;
+}
+
+.custom-amount {
+  grid-column: span 2;
+}
+
+/* CHECKBOX E BOTÃO CONTINUAR */
+.checkbox {
+  margin: 20px 0;
+  font-size: 14px;
+}
+
+.continue-button {
+  width: 100%;
+  padding: 12px;
+  background-color: #38c24e;
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+.continue-button:hover {
+  background-color: #2b9a3c;
+  box-shadow: 0 3px 8px rgba(46, 125, 50, 0.3);
+}
+
+.terms {
+  font-size: 12px;
+  margin-top: 15px;
+  color: #555;
+  line-height: 1.4;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 850px) {
+  .container {
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+  }
+
+    .footer {
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+  }
+
+  .left, .right {
+    width: 100%;
+    margin: 0;
+  }
+
+  .plant-image {
+    max-width: 90%;
+  }
+}
+
+/*SEÇÃO AJUDA*/
+#ajuda_section {
+  width: 100vw;
+  background-color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 80px 20px;
+  box-sizing: border-box;
+}
+
+.ajuda-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+.ajuda-icon {
+  width: 90px;
+  height: auto;
+}
+
+.ajuda-container h2 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #000000;
+  margin: 0;
+}
+
+.ajuda-container p {
+  font-size: 16px;
+  color: #555;
+  margin: 0;
+}
+
+
+/* RODAPÉ */
+footer {
+  width: 100vw; 
+  background-color: #2e7031;
+  color: white;
+  padding: 40px 20px 20px;
+  font-family: Arial, sans-serif;
+  margin: 0; 
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+
+footer img{
+  width: 50px;
+}
+
+/* CONTEÚDO PRINCIPAL DO FOOTER */
+#footer_content {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 40px;
+  max-width: 1200px;
+  margin: 0 auto; 
+}
+
+/* COLUNA DE CONTATOS / LOGO */
+#footer_contacts h1 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+#footer_contacts p {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+/* ÍCONES DE REDE SOCIAL */
+#footer_social_midia {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+#footer_social_midia a {
+  color: white;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+#footer_social_midia a:hover {
+  color: #b8ffb8;
+  transform: scale(1.05);
+}
+
+/* LISTAS DE LINKS */
+.footer-list {
+  list-style: none;
+  padding: 0;
+  min-width: 200px;
+}
+
+.footer-list h3 {
+  margin-bottom: 15px;
+  font-size: 18px;
+  color: #fff;
+}
+
+.footer-list a {
+  color: #d9f0da;
+  text-decoration: none;
+  font-size: 15px;
+}
+
+.footer-list a:hover {
+  text-decoration: underline;
+  color: #ffffff;
+}
+
+/* SEÇÃO DE EMAIL */
+#footer_mandarEmail {
+  margin-top: 20px;
+}
+
+#footer_mandarEmail h3 {
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+
+#footer_mandarEmail p {
+  font-size: 13px;
+  color: #c9eac9;
+  margin-bottom: 10px;
+}
+
+#input-group {
+  display: flex;
+  background-color: white;
+  border-radius: 10px;
+  overflow: hidden;
+  width: 100%;
+  max-width: 280px;
+}
+
+#input-group input {
+  border: none;
+  outline: none;
+  padding: 10px;
+  flex: 1;
+  font-size: 14px;
+}
+
+#input-group button {
+  background-color: #2fa441;
+  border: none;
+  color: white;
+  padding: 0 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#input-group button:hover {
+  background-color: #3dc451;
+}
+
+/* RODAPÉ INFERIOR */
+footer::after {
+  content: "© 2025 Semeando Esperança - CNPJ: 00.000.000/0000-05";
+  display: block;
+  text-align: center;
+  margin-top: 30px;
+  font-size: 14px;
+  color: #d0ead1;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 850px) {
+  #footer_content {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  #footer_social_midia {
+    flex-direction: row;
+    justify-content: center;
+  }
+
+  #input-group {
+    margin: 0 auto;
+  }
+}
+
+.container-correio {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.map-image {
+  width: 100%;
+  border-radius: 10px;
+  display: block;
+  margin: 0 auto;
+}
+form {
+  background-color: #d4edda;
+  padding: 20px;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+label {
+  display: block;
+  margin-bottom: 5px;
+  color: #333;
+  font-weight: bold;
+}
+input[type="text"] {
+  width: 100%;
+  padding: 0;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+button {
+  width: 100%;
+  padding: 12px;
+  background-color: #4CAF50;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+button:hover {
+  background-color: #45A049;
+}
+
+.map-frame {
+  width: 100%;
+  height: 300px;
+  border: none;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+a{
+  text-decoration: none;
+  color: black;
+}
